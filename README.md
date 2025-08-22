@@ -17,3 +17,17 @@
     - Created useTheme Hook to get and update theme configs
 
 ## Addding Routes
+
+    - Added Dashboard routes
+
+## Presist the theme
+
+    - using the localstorage
+
+## Added subtle animation
+
+    - while changing the theme
+
+## Dynamic layout
+
+    - using the condtional rendering

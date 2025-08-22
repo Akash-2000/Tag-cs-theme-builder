@@ -1,7 +1,7 @@
 import About from "../pages/About.jsx";
 import Dashboard from "../pages/Dashboard.jsx";
 import Contact from "../pages/Contact.jsx";
-import Layout from "../layout/Minimalist/TopBar.jsx";
+import Layout from "../layout/Layout.jsx";
 
 const Routes = [
   {

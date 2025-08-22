@@ -3,7 +3,6 @@
 
 @custom-variant dark (&:is(.dark *));
 
-
 @theme inline {
   /* Background & Foreground */
   --color-background: var(--background);
@@ -37,7 +36,6 @@
   --font-weight-extrabold: 800;
 }
 
-
 [data-theme="minimalist"] {
   --background: hsl(0 0% 100%);
   --foreground: hsl(240, 21%, 72%); /* dark gray */
@@ -46,27 +44,27 @@
 }
 
 [data-theme="dark"] {
-  --background: hsl(240, 10%, 5%);    /* near black */
-  --foreground: hsl(0, 0%, 98%);      /* almost white */
-  
+  --background: hsl(240, 10%, 5%); /* near black */
+  --foreground: hsl(0, 0%, 98%); /* almost white */
+
   --font-display: "Merriweather", serif;
   --font-weight-bold: 700;
 
   /* Font Colors */
-  --font-heading-color: hsl(0, 0%, 98%);    /* white for headings */
+  --font-heading-color: hsl(0, 0%, 98%); /* white for headings */
   --font-subheading-color: hsl(0, 0%, 80%); /* light gray */
-  --font-paragraph-color: hsl(0, 0%, 70%);  /* medium gray */
+  --font-paragraph-color: hsl(0, 0%, 70%); /* medium gray */
 }
 
 [data-theme="colorful"] {
-  --background:  hsl(320, 70%, 50%); /* blue → pink gradient */
-  --foreground: hsl(0, 0%, 100%);     /* white text for contrast */
-  
+  --background: hsl(320, 70%, 50%); /* blue → pink gradient */
+  --foreground: hsl(0, 0%, 100%); /* white text for contrast */
+
   --font-display: "Pacifico", cursive;
   --font-weight-bold: 600;
 
   /* Font Colors */
-  --font-heading-color: hsl(45, 100%, 60%);  /* bright yellow for pop */
+  --font-heading-color: hsl(45, 100%, 60%); /* bright yellow for pop */
   --font-subheading-color: hsl(160, 70%, 55%); /* teal for variety */
-  --font-paragraph-color: hsl(0, 0%, 100%);   /* white for readability */
+  --font-paragraph-color: hsl(0, 0%, 100%); /* white for readability */
 }

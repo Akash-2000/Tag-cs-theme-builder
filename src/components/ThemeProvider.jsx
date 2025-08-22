@@ -1,20 +1,29 @@
-import ThemeProviderContext from "../ThemeProviderContext"
-import { useState } from "react";
+import ThemeProviderContext from "../ThemeProviderContext";
+import { useState, useEffect } from "react";
 
-const ThemeProvider = ({ defaultTheme = { mode: 'colorful' }, children }) => {
-    const [storedTheme, setStoredTheme] = useState(defaultTheme);
+const ThemeProvider = ({ defaultTheme = "colorful", children }) => {
+  const [storedTheme, setStoredTheme] = useState(() => {
+    return localStorage.getItem("theme") || defaultTheme;
+  });
 
-    const value = {
-        theme: storedTheme,
-        setTheme: (theme) => {
-            setStoredTheme(theme);
-        }
-    };
-    return (
-        <ThemeProviderContext.Provider value={value}>
-            <div className={`${storedTheme.mode}`} data-theme={`${storedTheme.mode}`}>{children}</div>
-        </ThemeProviderContext.Provider>
-    )
-}
+  useEffect(() => {
+    localStorage.setItem("theme", storedTheme);
+  }, [storedTheme]);
 
-export default ThemeProvider
+  const value = {
+    theme: storedTheme,
+    setTheme: (theme) => {
+      setStoredTheme(theme);
+    },
+  };
+  console.log(storedTheme, "my stored theme");
+  return (
+    <ThemeProviderContext.Provider value={value}>
+      <div className={`${storedTheme}`} data-theme={`${storedTheme}`}>
+        {children}
+      </div>
+    </ThemeProviderContext.Provider>
+  );
+};
+
+export default ThemeProvider;

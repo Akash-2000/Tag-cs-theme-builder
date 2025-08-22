@@ -1,7 +1,9 @@
-import { ThemeProvider } from "./ThemeProvider";
 import { useRoutes } from "react-router-dom";
 import { BrowserRouter } from "react-router-dom";
+import { ToastContainer } from "react-toastify";
+
 import Routes from "./routes/routes.jsx";
+import ThemeProvider from "./components/ThemeProvider.jsx";
 
 const AppRoutes = () => {
   return useRoutes(Routes);
@@ -9,11 +11,13 @@ const AppRoutes = () => {
 
 function App() {
   return (
-    <ThemeProvider>
-      <BrowserRouter>
+    <BrowserRouter>
+      <ThemeProvider>
+        <ToastContainer />
         <AppRoutes />
-      </BrowserRouter>
-    </ThemeProvider>
+      </ThemeProvider>
+    </BrowserRouter>
+
   );
 }
 

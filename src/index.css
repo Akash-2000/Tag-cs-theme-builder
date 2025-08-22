@@ -3,12 +3,41 @@
 
 @custom-variant dark (&:is(.dark *));
 
+
 @theme inline {
+  /* Background & Foreground */
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+
+  /* Fonts */
   --font-display: var(--font-display);
-  --font-weight: var(--font-weight-bold);
+  --font-body: var(--font-body);
+
+  /* Headings */
+  --font-heading-family: var(--font-display);
+  --font-heading-color: var(--font-heading-color);
+  --font-heading-weight: var(--font-weight-bold);
+
+  /* Subheadings */
+  --font-subheading-family: var(--font-display);
+  --font-subheading-color: var(--font-subheading-color);
+  --font-subheading-weight: var(--font-weight-semibold);
+
+  /* Paragraphs */
+  --font-paragraph-family: var(--font-body);
+  --font-paragraph-color: var(--font-paragraph-color);
+  --font-paragraph-weight: var(--font-weight-normal);
+
+  /* Font Weights */
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
 }
+
+
 [data-theme="minimalist"] {
   --background: hsl(0 0% 100%);
   --foreground: hsl(240, 21%, 72%); /* dark gray */
@@ -17,15 +46,27 @@
 }
 
 [data-theme="dark"] {
-  --background: hsl(0, 63%, 44%);
-  --foreground: hsl(240 10% 3.9%); /* dark red */
-  --font-display: sans-serif;
+  --background: hsl(240, 10%, 5%);    /* near black */
+  --foreground: hsl(0, 0%, 98%);      /* almost white */
+  
+  --font-display: "Merriweather", serif;
   --font-weight-bold: 700;
+
+  /* Font Colors */
+  --font-heading-color: hsl(0, 0%, 98%);    /* white for headings */
+  --font-subheading-color: hsl(0, 0%, 80%); /* light gray */
+  --font-paragraph-color: hsl(0, 0%, 70%);  /* medium gray */
 }
 
 [data-theme="colorful"] {
-  --background: hsl(123, 63%, 44%);
-  --foreground: hsl(240 10% 3.9%); /* dark green */
+  --background:  hsl(320, 70%, 50%); /* blue → pink gradient */
+  --foreground: hsl(0, 0%, 100%);     /* white text for contrast */
+  
   --font-display: "Pacifico", cursive;
-  --font-weight-bold: 400;
+  --font-weight-bold: 600;
+
+  /* Font Colors */
+  --font-heading-color: hsl(45, 100%, 60%);  /* bright yellow for pop */
+  --font-subheading-color: hsl(160, 70%, 55%); /* teal for variety */
+  --font-paragraph-color: hsl(0, 0%, 100%);   /* white for readability */
 }
